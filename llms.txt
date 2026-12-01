@@ -27,6 +27,7 @@ English section: https://www.behrizmobadel.com/en/
 - Candle filter price, scope, capacity basis and RFQ comparison guide (Persian): https://www.behrizmobadel.com/candle-filter-price.html
 
 - Single-use versus recovery CIP selection, control and RFQ guide for beverage plants (Persian): https://www.behrizmobadel.com/cip-single-use-vs-recovery.html
+- CIP system price, supply-scope and bid-comparison checklist for food and beverage plants (Persian): https://www.behrizmobadel.com/cip-system-price-rfq.html
 
 - Batch, buffer and balance tank selection, control and RFQ guide for beverage lines (Persian): https://www.behrizmobadel.com/batch-buffer-balance-tank-guide.html
 - Stainless-steel process tank price, scope and bid-comparison checklist for beverage plants (Persian): https://www.behrizmobadel.com/stainless-steel-tank-price-rfq.html
