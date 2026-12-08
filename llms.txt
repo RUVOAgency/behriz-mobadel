@@ -73,6 +73,7 @@ English section: https://www.behrizmobadel.com/en/
 
 - Candle versus cartridge filter: official 2026 catalog comparison (pages 11-12), net-cycle capacity, RFQ attachment package, scope/price comparison, pilot testing and acceptance checklist (Persian): https://www.behrizmobadel.com/candle-vs-cartridge-filter.html
 - Beverage-filtration RFQ readiness, minimum attachment package, bid comparison and acceptance checklist for technical and procurement teams (Persian): https://www.behrizmobadel.com/filtration-rfq-checklist.html
+- Beverage-filtration skid versus standalone equipment RFQ guide: battery limits, scope/price matrix, P&ID, controls, CIP, FAT and handover (Persian): https://www.behrizmobadel.com/beverage-filtration-skid-rfq.html
 - Beverage-filtration capacity selection by peak flow, net cycle capacity, downtime, pressure drop and pilot evidence (Persian): https://www.behrizmobadel.com/beverage-filtration-capacity-selection.html
 - Cartridge filtration decision and sample-test guide for particle-associated versus soluble COD in starch wastewater (Persian): https://www.behrizmobadel.com/cartridge-filter-cod-starch-wastewater.html
 - Cartridge filtration decision and sample-test guide for particle-associated versus soluble COD in starch wastewater (English): https://www.behrizmobadel.com/en/cartridge-filter-cod-starch-wastewater.html
