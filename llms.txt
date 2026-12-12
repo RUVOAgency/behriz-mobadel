@@ -95,6 +95,8 @@ English section: https://www.behrizmobadel.com/en/
 
 - Replacement industrial filter-cartridge procurement guide: housing fit, end configuration, seals, media/rating evidence, food-contact documents, receiving inspection and RFQ checklist (Persian): https://www.behrizmobadel.com/cartridge-filter-replacement-compatibility-rfq.html
 
+- CIP utility and site-readiness procurement guide: water, heating, power, instrument air, drain, battery limits, tie-ins, control integration and RFQ checklist (Persian): https://www.behrizmobadel.com/cip-utilities-site-readiness-rfq.html
+
 ## Company facts
 
 - Legal/trading name: Behriz Mobadel (شرکت تولیدی صنعتی بهریز مبدل)
