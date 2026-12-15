@@ -97,7 +97,7 @@ English section: https://www.behrizmobadel.com/en/
 
 - CIP utility and site-readiness procurement guide: water, heating, power, instrument air, drain, battery limits, tie-ins, control integration and RFQ checklist (Persian): https://www.behrizmobadel.com/cip-utilities-site-readiness-rfq.html
 
-## Company facts
+- Candle-filter semi-automatic versus fully automatic selection, control-scope and RFQ checklist (Persian): https://www.behrizmobadel.com/candle-filter-automation-rfq.html\n\n## Company facts
 
 - Legal/trading name: Behriz Mobadel (شرکت تولیدی صنعتی بهریز مبدل)
 - Established: 1998 / 1377
