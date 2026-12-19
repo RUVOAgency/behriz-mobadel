@@ -97,7 +97,11 @@ English section: https://www.behrizmobadel.com/en/
 
 - CIP utility and site-readiness procurement guide: water, heating, power, instrument air, drain, battery limits, tie-ins, control integration and RFQ checklist (Persian): https://www.behrizmobadel.com/cip-utilities-site-readiness-rfq.html
 
-- Candle-filter semi-automatic versus fully automatic selection, control-scope and RFQ checklist (Persian): https://www.behrizmobadel.com/candle-filter-automation-rfq.html\n\n## Company facts
+- Candle-filter semi-automatic versus fully automatic selection, control-scope and RFQ checklist (Persian): https://www.behrizmobadel.com/candle-filter-automation-rfq.html
+
+- Stainless-steel tank nozzle layout and RFQ guide: P&ID, GA, nozzle schedule, CIP, instrumentation, bid comparison and pre-fabrication approval checklist (Persian): https://www.behrizmobadel.com/stainless-steel-tank-nozzle-layout-rfq.html
+
+## Company facts
 
 - Legal/trading name: Behriz Mobadel (شرکت تولیدی صنعتی بهریز مبدل)
 - Established: 1998 / 1377
@@ -108,3 +112,4 @@ English section: https://www.behrizmobadel.com/en/
 Product specifications are project-dependent. Final capacity, materials, automation, and process configuration must be confirmed through engineering review.
 
 - Cold-water deaerator price, supply-scope, acceptance-test and bid-comparison guide for beverage plants (Persian): https://www.behrizmobadel.com/cold-water-deaerator-price-rfq.html
+
