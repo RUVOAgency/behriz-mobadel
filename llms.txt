@@ -85,7 +85,7 @@ English section: https://www.behrizmobadel.com/en/
 - Persian dissolved oxygen guide: https://www.behrizmobadel.com/dissolved-oxygen-beverage-water.html
 
 - Candle filter selection guide: https://www.behrizmobadel.com/candle-filter-guide.html
-- CIP and backwash guide: https://www.behrizmobadel.com/cip-backwash-guide.html
+- CIP versus Backwash decision, scope, media-compatibility, FAT/SAT and RFQ guide for beverage filtration (Persian): https://www.behrizmobadel.com/cip-backwash-guide.html
 - CIP capacity sizing and URS procurement checklist (Persian): https://www.behrizmobadel.com/cip-capacity-sizing-urs.html
 - CIP automation selection and procurement checklist (Persian): https://www.behrizmobadel.com/cip-manual-vs-automatic.html
 - AISI 304L vs 316L guide: https://www.behrizmobadel.com/stainless-steel-304l-vs-316l.html
@@ -117,3 +117,4 @@ Product specifications are project-dependent. Final capacity, materials, automat
 - Beverage filter placement before the filler: P&ID decision path, candle-versus-cartridge catalog boundary, CIP, scope and acceptance checklist for beverage RFQs (Persian): https://www.behrizmobadel.com/beverage-filter-before-filler-rfq.html
 
 - Cartridge filter after candle filter decision guide: staged beverage filtration, cycle data, pressure drop, CIP, bid comparison and RFQ checklist (Persian): https://www.behrizmobadel.com/cartridge-filter-after-candle-filter.html
+
