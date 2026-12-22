@@ -115,3 +115,5 @@ Product specifications are project-dependent. Final capacity, materials, automat
 - Cold-water deaerator price, supply-scope, acceptance-test and bid-comparison guide for beverage plants (Persian): https://www.behrizmobadel.com/cold-water-deaerator-price-rfq.html
 
 - Beverage filter placement before the filler: P&ID decision path, candle-versus-cartridge catalog boundary, CIP, scope and acceptance checklist for beverage RFQs (Persian): https://www.behrizmobadel.com/beverage-filter-before-filler-rfq.html
+
+- Cartridge filter after candle filter decision guide: staged beverage filtration, cycle data, pressure drop, CIP, bid comparison and RFQ checklist (Persian): https://www.behrizmobadel.com/cartridge-filter-after-candle-filter.html
