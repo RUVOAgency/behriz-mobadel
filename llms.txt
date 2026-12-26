@@ -21,6 +21,8 @@ English section: https://www.behrizmobadel.com/en/
 
 ## Technical references
 
+- Candle filter single, buffer, parallel and standby procurement guide for beverage lines (Persian): https://www.behrizmobadel.com/candle-filter-parallel-standby-rfq.html
+
 - Beverage clarification and outlet-turbidity acceptance for filtration RFQs (Persian): https://www.behrizmobadel.com/beverage-clarification.html
 
 - Cartridge-filter total cost of ownership, consumables, downtime and bid-comparison guide (Persian): https://www.behrizmobadel.com/cartridge-filter-tco-guide.html
