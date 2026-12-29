@@ -23,6 +23,8 @@ English section: https://www.behrizmobadel.com/en/
 
 ## Technical references
 
+- Retrofitting a candle filter in an existing beverage line: tie-ins, downtime, commissioning and RFQ checklist (Persian): https://www.behrizmobadel.com/candle-filter-retrofit-rfq.html
+
 - Candle filter single, buffer, parallel and standby procurement guide for beverage lines (Persian): https://www.behrizmobadel.com/candle-filter-parallel-standby-rfq.html
 
 - Beverage clarification and outlet-turbidity acceptance for filtration RFQs (Persian): https://www.behrizmobadel.com/beverage-clarification.html
