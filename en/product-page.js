@@ -35,7 +35,7 @@ const processSection = p.process ? `<section class="filter-process"><div class="
 document.querySelector("#product-page").innerHTML = `
   <section class="product-hero"><div class="container product-hero-grid">
     <div class="product-intro"><a href="en/products.html">Products / ${p.cat}</a><span>BEHRIZ PROCESS SYSTEMS</span><h1>${p.name}</h1><p>${p.summary}</p>
-      <div class="product-actions"><a class="btn btn-primary" href="https://wa.me/982156417494?text=${whatsappText}">Request via WhatsApp →</a><a class="btn btn-outline" href="tel:+982156417494">Call Sales</a></div>
+      <div class="product-actions"><a class="btn btn-primary" href="https://wa.me/982156417494?text=${whatsappText}">Request via WhatsApp →</a><a class="btn btn-outline" href="tel:+989122961146"><bdi>Call: +98 912 296 1146</bdi></a><a class="btn btn-outline" href="tel:+989207410586"><bdi>Call: +98 920 741 0586</bdi></a></div>
     </div><div class="product-visual"><img src="${p.image}" alt="${p.name}"><i>BEHRIZ / ${p.cat}</i></div>
   </div></section>
   <section class="product-content"><div class="container product-content-grid">

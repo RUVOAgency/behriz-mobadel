@@ -90,7 +90,7 @@ const processSection = p.process
 document.querySelector("#product-page").innerHTML = `
   <section class="product-hero"><div class="container product-hero-grid">
     <div class="product-intro"><a href="products.html">محصولات / ${p.cat}</a><span>${p.en}</span><h1>${p.name}</h1><p>${p.summary}</p>
-      <div class="product-actions"><a class="btn btn-primary" href="https://wa.me/982156417494?text=${whatsappText}">استعلام در واتساپ ←</a><a class="btn btn-outline" href="tel:+982156417494">تماس با فروش</a></div>
+      <div class="product-actions"><a class="btn btn-primary" href="https://wa.me/982156417494?text=${whatsappText}">استعلام در واتساپ ←</a><a class="btn btn-outline" href="tel:+989122961146"><bdi>تماس: ۰۹۱۲ ۲۹۶ ۱۱۴۶</bdi></a><a class="btn btn-outline" href="tel:+989207410586"><bdi>تماس: ۰۹۲۰ ۷۴۱ ۰۵۸۶</bdi></a></div>
     </div>
     <div class="product-visual"><img src="${p.image}" alt="${p.name}"><i>BEHRIZ / ${p.cat}</i></div>
   </div></section>
