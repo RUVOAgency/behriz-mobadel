@@ -126,3 +126,6 @@ Product specifications are project-dependent. Final capacity, materials, automat
 
 - Cartridge filter after candle filter decision guide: staged beverage filtration, cycle data, pressure drop, CIP, bid comparison and RFQ checklist (Persian): https://www.behrizmobadel.com/cartridge-filter-after-candle-filter.html
 
+
+- Afghanistan industrial cartridge-filter RFQ guide in Dari/Persian: process data, washable-element scope and destination city: https://www.behrizmobadel.com/afghanistan-cartridge-filter-rfq.html
+- Afghanistan industrial cartridge-filter RFQ guide in English: https://www.behrizmobadel.com/en/afghanistan-cartridge-filter-rfq.html
